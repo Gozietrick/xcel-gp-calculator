@@ -1,0 +1,28 @@
+{
+  "name": "xcel-gp-calculator",
+  "version": "1.0.0",
+  "description": "A GP calculator API",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon",
+    "start": "node src/main.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Gozietrick/xcel-gp-calculator.git"
+  },
+  "author": "UGOCHUKWU PATRICK",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Gozietrick/xcel-gp-calculator/issues"
+  },
+  "homepage": "https://github.com/Gozietrick/xcel-gp-calculator#readme",
+  "dependencies": {
+    "compression": "^1.8.1",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "helmet": "^8.1.0",
+    "zod": "^4.0.14"
+  }
+}
